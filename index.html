@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Admin Restaurante</title>
+
+<style>
+body{font-family:Arial;background:#111;color:#fff;padding:20px}
+h1{color:#00ff99}
+input,button{padding:10px;margin:5px}
+.card{background:#222;padding:10px;margin:10px 0;border-radius:8px}
+button{cursor:pointer}
+</style>
+</head>
+<body>
+
+<h1>🧑‍💼 ADMIN PANEL</h1>
+
+<!-- 📦 PRODUCTOS -->
+<h2>Productos</h2>
+<input id="pname" placeholder="Producto">
+<input id="pprice" type="number" placeholder="Precio">
+<button onclick="addProduct()">Agregar producto</button>
+
+<div id="products"></div>
+
+<hr>
+
+<!-- 👥 MESEROS -->
+<h2>Meseros</h2>
+<input id="uname" placeholder="Usuario">
+<input id="upass" placeholder="Password">
+<button onclick="addUser()">Crear mesero</button>
+
+<div id="users"></div>
+
+<hr>
+
+<!-- 📊 ESTADÍSTICAS -->
+<h2>Pedidos por mesero</h2>
+<div id="stats"></div>
+
+<script type="module" src="admin.js"></script>
+</body>
+</html>
